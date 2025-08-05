@@ -16,6 +16,8 @@ Since this guide specifically targets Deaf users whose natural language is Sign 
 
 ## 2. Vibrating alerts
 
+<img width="1061" height="713" alt="Guideline2" src="https://github.com/user-attachments/assets/c5083465-f37e-48d9-b6a5-f3458ba090af" />
+
 **Key Findings:**
 * _Vibrating alerts:_ Use vibrating alerts as an alternative to auditory cues.
 * _Sensory feedback:_ Implement vibration to provide users with sensory feedback about system responses.
@@ -23,12 +25,16 @@ Since this guide specifically targets Deaf users whose natural language is Sign 
 
 ## 3. Videos
 
+<img width="894" height="557" alt="Guideline3" src="https://github.com/user-attachments/assets/e82d7570-db3e-433e-81f2-6bb23b326bdf" />
+
 **Key Findings:**
 * _Videos as medium:_ Videos should serve as a communicative, informative, and explanatory tool for Deaf users.
 * _Subtitles:_ Videos with audio must include subtitles that users can toggle on or off, catering especially to Deaf users with literacy proficiency.
 * _Reinforcing content:_ Videos enable Deaf users to receive information that reinforces the textual content presented within the application.
 
 ## 4. Text
+
+<img width="894" height="557" alt="Guideline4" src="https://github.com/user-attachments/assets/41f0e93d-f83b-4d01-af1b-a3f4b765cc55" />
 
 **Key Findings:**
 * _Avoid long texts: Avoid placing long texts in the application interface.
@@ -40,6 +46,8 @@ Since this guide specifically targets Deaf users whose natural language is Sign 
 
 ## 5. Plain language
 
+<img width="685" height="557" alt="Guideline5" src="https://github.com/user-attachments/assets/e0e92f33-721f-4a31-b764-3d09011cc0f2" />
+
 **Key Findings:**
 Use simple language:
 Use the simplest language possible for instructions and messages presented.
@@ -49,6 +57,8 @@ Use the simplest language possible for instructions and messages presented.
 * _Glossary in SL:_ Use a glossary in Sign Language if jargon is required.
 
 ## 6. Easy navigation
+
+<img width="1023" height="558" alt="Guideline6" src="https://github.com/user-attachments/assets/4870282f-c47a-430c-b309-6b63cea6e06f" />
 
 User-centered design:
 Design interfaces that are accessible and user-friendly by involving users in the design and testing process.
@@ -64,6 +74,9 @@ Define a vertical or horizontal orientation based on contextual factors, such as
 
 ## 7. Tutorials and help
 
+<img width="660" height="557" alt="Guideline7" src="https://github.com/user-attachments/assets/8f19eea3-8c13-4136-9453-ac7af0a99cf7" />
+
+
 Help tutorials:
 Include help tutorials that explain how to use specific segments or activities within the application.
 
@@ -77,6 +90,9 @@ Cross-guideline implementation:
 Implement this guideline in conjunction with the SL, Videos, Text, and Plain Language guidelines.
 
 ## 8. Aesthetic and minimalist design
+
+<img width="1129" height="1192" alt="Guideline8" src="https://github.com/user-attachments/assets/6d99b54a-3e1b-4d69-8af6-77dafb7143cc" />
+
 
 Essential components only:
 Include only the components that are strictly necessary for the functionality of the application.
@@ -134,6 +150,9 @@ Non-verbal audio only:
 Ensure that audio alerts serve exclusively as feedback mechanisms and do not include spoken language.
 
 ## 13. System visibility
+
+<img width="876" height="599" alt="Guideline13" src="https://github.com/user-attachments/assets/412a0f67-4827-4851-9434-e8ff6c0e6756" />
+
 
 Clear visual cues:
 Use clear visual cues that effectively communicate what is happening within the application.
