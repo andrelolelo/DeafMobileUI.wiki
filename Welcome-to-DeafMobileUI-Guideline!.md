@@ -4,9 +4,7 @@
 # DeafMobileUI: A design guide for mobile interfaces centered on Deaf users: A resource for developers
 
 ## 1. Sign Language
-Since this guide specifically targets Deaf users whose natural language is Sign Language (SL), it is essential to incorporate their primary language within the application. This approach enables users to access information that is typically presented only in oral or written form, thereby improving comprehension and overall accessibility. Additionally, optimizing the interface layout is important to ensure that Sign Language content is clear and visible, helping Deaf users better understand the information.
-
-It is important to emphasize that Sign Language (SL) is the medium, while the goal is effective communication. For this reason, SL representation should not be limited to videos; it can also include textual formats such as SignWriting notation.
+Since this guide specifically targets Deaf users whose natural language is Sign Language (SL), it is essential to incorporate their primary language within the application. This approach enables users to access information that is typically presented only in oral or written form, thereby improving comprehension and overall accessibility. It is important to emphasize that Sign Language (SL) is the medium, while the goal is effective communication. For this reason, SL representation should not be limited to videos; it can also include textual formats such as SignWriting notation.
 
 **Key Findings:**
 * _SL integration:_ Sign Language must be incorporated into the application, either through video or textual representation.
