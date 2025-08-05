@@ -6,6 +6,8 @@
 ## 1. Sign Language
 Since this guide specifically targets Deaf users whose natural language is Sign Language (SL), it is essential to incorporate their primary language within the application. This approach enables users to access information that is typically presented only in oral or written form, thereby improving comprehension and overall accessibility. It is important to emphasize that Sign Language (SL) is the medium, while the goal is effective communication. For this reason, SL representation should not be limited to videos; it can also include textual formats such as SignWriting notation.
 
+<img width="876" height="599" alt="Guideline1" src="https://github.com/user-attachments/assets/2c3cbe87-44fe-4fbd-b31a-f19c1235923e" />
+
 **Key Findings:**
 * _SL integration:_ Sign Language must be incorporated into the application, either through video or textual representation.
 * _Community involvement:_ Participation of the Deaf community is essential throughout the development process.
