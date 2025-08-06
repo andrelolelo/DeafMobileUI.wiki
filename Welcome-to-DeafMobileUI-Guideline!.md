@@ -17,25 +17,47 @@ Since this guide specifically targets Deaf users whose natural language is Sign 
 ## 2. Vibrating alerts
 One of the most prominent features of mobile devices is their capacity to vibrate. Vibrating actuators provide an effective alternative for Deaf and hard of hearing users, helping them stay aware of important events happening around them.
 
-It is recommended to incorporate vibration alerts as an alternative to sound, especially to notify users of key actions or events within the application. This type of sensory feedback can significantly enhance accessibility and overall user experience. Figure X shows an implementation where a vibration is triggered  to transmit feedback to the user.
+It is recommended to incorporate vibration alerts as an alternative to sound, especially to notify users of key actions or events within the application. This type of sensory feedback can significantly enhance accessibility and overall user experience. Figure 2 shows an implementation where a vibration is triggered  to transmit feedback to the user.
 
 <img width="1061" height="713" alt="Guideline2" src="https://github.com/user-attachments/assets/c5083465-f37e-48d9-b6a5-f3458ba090af" />
 
-**💡 Key Findings:**
+**💡 Key takeaway:**
 * _Vibrating alerts:_ Use vibrating alerts as an alternative to auditory cues.
 * _Sensory feedback:_ Implement vibration to provide users with sensory feedback about system responses.
 * _Multimodal feedback:_ Combine vibration with visual indicators to enhance feedback and improve user awareness.
 
 ## 3. Videos
+Visual-gestural communication is most effectively delivered through video. For Deaf users, video serves as a communicative, informative, and explanatory medium that does not rely on audio or written text. Below is a summary of key recommendations for recording Sign Language (SL) videos, based on the work of Veinberg (2019):
+
+* ✅ Ensure sufficient contrast between the interpreter’s clothing and their skin tone.
+* 💡 Use uniform lighting to avoid shadows that could interfere with visibility.
+* 🎥 Position the camera so the interpreter maintains direct eye contact with the viewer.
+* 📱 Place the video based on the app's layout and interface elements. A 4:3 or 1:1 aspect ratio is recommended, occupying at least one-third of the screen.
+* ✍️ If spoken language is included, videos must include subtitles to ensure accessibility (see Fig. 3).
 
 <img width="894" height="557" alt="Guideline3" src="https://github.com/user-attachments/assets/e82d7570-db3e-433e-81f2-6bb23b326bdf" />
 
-**Key Findings:**
+**Key takeaway:**
 * _Videos as medium:_ Videos should serve as a communicative, informative, and explanatory tool for Deaf users.
 * _Subtitles:_ Videos with audio must include subtitles that users can toggle on or off, catering especially to Deaf users with literacy proficiency.
 * _Reinforcing content:_ Videos enable Deaf users to receive information that reinforces the textual content presented within the application.
 
 ## 4. Text
+Due to language barriers, many Deaf individuals may have lower levels of literacy in written languages. Therefore, it is essential to use short, clear, and objective sentences throughout the user interface.
+
+From a design standpoint, special attention should be given to typography and font size to improve readability and user comfort.
+* ✍️ Prefer Sans Serif typefaces, as they tend to be cleaner and easier to read on screens.
+* 🔍 Ensure that font size is sufficiently large and scalable to accommodate a variety of users.
+
+According to Lupton (2014), several key principles should be considered when designing with typography:
+
+* 🖥️ Use a font family designed for screen display to enhance readability on mobile devices.
+* 🔠 Apply typographic hierarchy by assigning clear and distinct sizes to titles and subtitles within the application.
+* 🔤 Limit the number of font families to a maximum of two or three to maintain visual coherence and prevent distraction.
+* 📏 Avoid overcrowding the interface with large blocks or long lines of text to support readability and reduce cognitive overload.
+* ⚫ Use black text for long passages to enhance contrast, improve legibility, and reduce eye strain.
+
+While simplified language is essential for accessibility, it's also important to recognize that some Deaf users may have higher levels of literacy. Therefore, the inclusion of written information should not be neglected in the interface. Figure 4 shows an example of effective text layout within a mobile interface.
 
 <img width="894" height="557" alt="Guideline4" src="https://github.com/user-attachments/assets/41f0e93d-f83b-4d01-af1b-a3f4b765cc55" />
 
