@@ -4,20 +4,33 @@
 # DeafMobileUI: A design guide for mobile interfaces centered on Deaf users: A resource for developers
 
 ## 1. Sign Language
-Since this guide specifically targets Deaf users whose natural language is Sign Language (SL), it is essential to incorporate their primary language within the application. This approach enables users to access information that is typically presented only in oral or written form, thereby improving comprehension and overall accessibility. It is important to emphasize that Sign Language (SL) is the medium, while the goal is effective communication. For this reason, SL representation should not be limited to videos; it can also include textual formats such as SignWriting notation.
+Since this guide focuses specifically on Deaf users whose natural language is Sign Language, it is essential to integrate SL directly into the application interface. Doing so allows users to access information that is often only available in oral or written form, thereby improving comprehension, accessibility, and inclusion. SL is the medium, but the goal is effective communication.
+
+To support this, designers should:
+* 🎥 Include SL videos to explain key content and interactions.
+* 📝 Consider alternative SL representations, such as SignWriting notation.
+* 📐 Optimize screen layout to ensure SL content is clear, visible, and unobstructed.
+
+By treating SL not as an add-on but as a core part of the communication strategy, designers create interfaces that better respect the linguistic and cultural identity of Deaf users.
 
 <img width="876" height="599" alt="Guideline1" src="https://github.com/user-attachments/assets/2c3cbe87-44fe-4fbd-b31a-f19c1235923e" />
 
-**Key Findings:**
+**Key takeaway:**
 * _SL integration:_ Sign Language must be incorporated into the application, either through video or textual representation.
 * _Community involvement:_ Participation of the Deaf community is essential throughout the development process.
 * _Communication tools:_ Videos and written notation are tools designed to facilitate effective communication.
 * _Visual presentation:_ SL content should be delivered via visual elements such as dialog boxes, modal windows, or pop-up interfaces—especially when using video.
 
 ## 2. Vibrating alerts
-One of the most prominent features of mobile devices is their capacity to vibrate. Vibrating actuators provide an effective alternative for Deaf and hard of hearing users, helping them stay aware of important events happening around them.
+One of the most prominent features of mobile devices is their ability to vibrate. For individuals with hearing impairments, vibrating actuators provide an effective alternative to sound, helping users stay attentive and aware of events and notifications within their environment. Vibratory feedback offers a tactile form of communication, enhancing accessibility and user awareness.
 
-It is recommended to incorporate vibration alerts as an alternative to sound, especially to notify users of key actions or events within the application. This type of sensory feedback can significantly enhance accessibility and overall user experience. Figure 2 shows an implementation where a vibration is triggered  to transmit feedback to the user.
+To improve usability for Deaf users, it is important to:
+
+* 📳Incorporate vibrating alerts as an alternative to sound-based cues
+* 📳 Use vibration to confirm key actions (e.g., form submissions, errors, or system feedback)
+* 📳Ensure that vibrations are distinct and noticeable, without being intrusive
+
+Figure 2 illustrates an example of vibratory feedback implementation within a mobile interface.
 
 <img width="1061" height="713" alt="Guideline2" src="https://github.com/user-attachments/assets/c5083465-f37e-48d9-b6a5-f3458ba090af" />
 
