@@ -15,10 +15,13 @@ Since this guide specifically targets Deaf users whose natural language is Sign 
 * _Visual presentation:_ SL content should be delivered via visual elements such as dialog boxes, modal windows, or pop-up interfaces—especially when using video.
 
 ## 2. Vibrating alerts
+One of the most prominent features of mobile devices is their capacity to vibrate. Vibrating actuators provide an effective alternative for Deaf and hard of hearing users, helping them stay aware of important events happening around them.
+
+It is recommended to incorporate vibration alerts as an alternative to sound, especially to notify users of key actions or events within the application. This type of sensory feedback can significantly enhance accessibility and overall user experience. Figure X shows an implementation where a vibration is triggered  to transmit feedback to the user.
 
 <img width="1061" height="713" alt="Guideline2" src="https://github.com/user-attachments/assets/c5083465-f37e-48d9-b6a5-f3458ba090af" />
 
-**Key Findings:**
+**💡 Key Findings:**
 * _Vibrating alerts:_ Use vibrating alerts as an alternative to auditory cues.
 * _Sensory feedback:_ Implement vibration to provide users with sensory feedback about system responses.
 * _Multimodal feedback:_ Combine vibration with visual indicators to enhance feedback and improve user awareness.
