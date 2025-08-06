@@ -62,14 +62,27 @@ While simplified language is essential for accessibility, it's also important to
 <img width="894" height="557" alt="Guideline4" src="https://github.com/user-attachments/assets/41f0e93d-f83b-4d01-af1b-a3f4b765cc55" />
 
 **Key Findings:**
-* _Avoid long texts: Avoid placing long texts in the application interface.
-* _Be concise: Write concise and objective sentences or instructions.
-* _Plain language: Preferably use plain language to ensure clarity.
-* _Typography principles: Apply typography principles and related best practices.
-* _Sans Serif fonts: Use Sans Serif fonts for better readability.
-* _Choose appropriate font size: Select an appropriate font size to enhance readability.
+* _Avoid long texts:_ Avoid placing long texts in the application interface.
+* _Be concise:_ Write concise and objective sentences or instructions.
+* _Plain language:_ Preferably use plain language to ensure clarity.
+* _Typography principles:_ Apply typography principles and related best practices.
+* _Sans Serif fonts:_ Use Sans Serif fonts for better readability.
+* _Choose appropriate font size:_ Select an appropriate font size to enhance readability.
 
 ## 5. Plain language
+Plain language is a simple and effective writing style that facilitates easy comprehension. Text written in plain language should be:
+* Clear and coherent.
+* Well-structured.
+* Focused on conveying one idea per sentence.
+* Free of technical terms or linguistic jargon.
+
+Using plain language in the user interface allows Deaf users to:
+* 📍 Quickly find necessary information
+* 🧭 Understand instructions
+* 🧠 Grasp the application's content more effectively
+* 🖼️ Figure X shows a layout example combining text with a pictorial representation.
+
+Figure 5 shows a layout example combining text with a pictorial representation.
 
 <img width="685" height="557" alt="Guideline5" src="https://github.com/user-attachments/assets/e0e92f33-721f-4a31-b764-3d09011cc0f2" />
 
