@@ -95,6 +95,10 @@ Use the simplest language possible for instructions and messages presented.
 * _Glossary in SL:_ Use a glossary in Sign Language if jargon is required.
 
 ## 6. Easy navigation
+Navigation can often be confusing or unintuitive for Deaf users. To improve usability and accessibility, it is essential to design navigation paths that are clear, consistent, and meaningful.
+* 🧭 One effective method is card sorting, which helps identify how Deaf users naturally group and interpret content, allowing for more intuitive navigation structures.
+
+Figure 6 presents a basic example of a simplified navigation layout.
 
 <img width="1023" height="558" alt="Guideline6" src="https://github.com/user-attachments/assets/4870282f-c47a-430c-b309-6b63cea6e06f" />
 
